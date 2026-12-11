@@ -2,10 +2,11 @@
 /* Featured projects */
 
 .work {
-  --work-ink: #292a27;
-  --work-muted: #777970;
-  --work-line: #deded6;
-  --work-accent: #8b735d;
+  --work-ink: #006D77;
+  --work-muted: #83C5BE;
+  --work-line: #EDF6F9;
+  --work-accent: #E29578;
+
 
   max-width: 1080px;
   margin: 110px auto;
