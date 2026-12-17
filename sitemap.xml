@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The XML declaration identifies this as UTF-8 XML. -->
+<!-- urlset is the container required by sitemap protocols. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Each url block lists one public page. -->
+  <url><loc>https://melinasaaid.github.io/</loc></url>
+  <url><loc>https://melinasaaid.github.io/projects.html</loc></url>
+  <url><loc>https://melinasaaid.github.io/skills.html</loc></url>
+  <url><loc>https://melinasaaid.github.io/learning.html</loc></url>
+  <url><loc>https://melinasaaid.github.io/contact.html</loc></url>
+</urlset>

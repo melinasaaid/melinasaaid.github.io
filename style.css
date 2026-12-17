@@ -1,0 +1,2357 @@
+/* STYLE RULE: Apply the following declarations to ":root". */
+:root {
+/* CSS PROPERTY: "--ink" is set to "#FAF6F5". */
+  --ink: #FAF6F5;
+/* CSS PROPERTY: "--ink-soft" is set to "#F3ECEA". */
+  --ink-soft: #F3ECEA;
+/* CSS PROPERTY: "--panel" is set to "#F3ECEA". */
+  --panel: #F3ECEA;
+/* CSS PROPERTY: "--line" is set to "rgba(152,85,95,0.22)". */
+  --line: rgba(152,85,95,0.22);
+/* CSS PROPERTY: "--line-strong" is set to "rgba(152,85,95,0.45)". */
+  --line-strong: rgba(152,85,95,0.45);
+/* CSS PROPERTY: "--paper" is set to "#241719". */
+  --paper: #241719;
+/* CSS PROPERTY: "--muted" is set to "#6B5659". */
+  --muted: #6B5659;
+/* CSS PROPERTY: "--acid" is set to "#7A2E3A". */
+  --acid: #7A2E3A;
+/* CSS PROPERTY: "--pink" is set to "#98555F". */
+  --pink: #98555F;
+/* CSS PROPERTY: "--serif" is set to "Georgia, "Times New Roman", serif". */
+  --serif: Georgia, "Times New Roman", serif;
+/* CSS PROPERTY: "--sans" is set to "Arial, Helvetica, sans-serif". */
+  --sans: Arial, Helvetica, sans-serif;
+/* CSS PROPERTY: "--mono" is set to "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace". */
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to "*". */
+* { box-sizing: border-box; }
+
+/* STYLE RULE: Apply the following declarations to "html". */
+html {
+/* CSS PROPERTY: "scroll-behavior" is set to "smooth". */
+  scroll-behavior: smooth;
+/* CSS PROPERTY: "background" is set to "var(--ink)". */
+  background: var(--ink);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to "body". */
+body {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "overflow-x" is set to "hidden". */
+  overflow-x: hidden;
+/* CSS PROPERTY: "isolation" is set to "isolate". */
+  isolation: isolate;
+/* CSS PROPERTY: "background" is set to "". */
+  background:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 12% 18%, rgba(152,85,95,0.10), transparent 24%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 88% 72%, rgba(122,46,58,0.07), transparent 28%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    var(--ink);
+/* CSS PROPERTY: "color" is set to "var(--paper)". */
+  color: var(--paper);
+/* CSS PROPERTY: "font-family" is set to "var(--sans)". */
+  font-family: var(--sans);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to "body::before". */
+/* CSS PROPERTY: "body" is set to ":before {". */
+body::before {
+/* CSS PROPERTY: "content" is set to """". */
+  content: "";
+/* CSS PROPERTY: "position" is set to "fixed". */
+  position: fixed;
+/* CSS PROPERTY: "inset" is set to "0". */
+  inset: 0;
+/* CSS PROPERTY: "z-index" is set to "-1". */
+  z-index: -1;
+/* CSS PROPERTY: "opacity" is set to "0.18". */
+  opacity: 0.18;
+/* CSS PROPERTY: "background-image" is set to "". */
+  background-image:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    linear-gradient(rgba(122,46,58,0.08) 1px, transparent 1px),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    linear-gradient(90deg, rgba(122,46,58,0.08) 1px, transparent 1px);
+/* CSS PROPERTY: "background-size" is set to "72px 72px". */
+  background-size: 72px 72px;
+/* CSS PROPERTY: "animation" is set to "gridDrift 14s linear infinite". */
+  animation: gridDrift 14s linear infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".is-loading". */
+.is-loading {
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".brand-loader". */
+.brand-loader {
+/* CSS PROPERTY: "position" is set to "fixed". */
+  position: fixed;
+/* CSS PROPERTY: "inset" is set to "0". */
+  inset: 0;
+/* CSS PROPERTY: "z-index" is set to "3000". */
+  z-index: 3000;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "background-color" is set to "var(--ink)". */
+  background-color: var(--ink);
+/* CSS PROPERTY: "background-image" is set to "". */
+  background-image:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    linear-gradient(rgba(122,46,58,0.10) 1px, transparent 1px),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    linear-gradient(90deg, rgba(122,46,58,0.10) 1px, transparent 1px);
+/* CSS PROPERTY: "background-size" is set to "72px 72px". */
+  background-size: 72px 72px;
+/* CSS PROPERTY: "color" is set to "var(--paper)". */
+  color: var(--paper);
+/* CSS PROPERTY: "transition" is set to "". */
+  transition:
+    opacity 0.55s ease,
+    visibility 0.55s ease;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-code". */
+.loader-code {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "top" is set to "4vh". */
+  top: 4vh;
+/* CSS PROPERTY: "left" is set to "4vw". */
+  left: 4vw;
+/* CSS PROPERTY: "width" is set to "auto". */
+  width: auto;
+/* CSS PROPERTY: "height" is set to "auto". */
+  height: auto;
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "padding" is set to "0". */
+  padding: 0;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "opacity" is set to "0.55". */
+  opacity: 0.55;
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font" is set to "clamp(0.62rem, 1vw, 0.82rem)/1.8 var(--mono)". */
+  font: clamp(0.62rem, 1vw, 0.82rem)/1.8 var(--mono);
+/* CSS PROPERTY: "white-space" is set to "pre". */
+  white-space: pre;
+/* CSS PROPERTY: "pointer-events" is set to "none". */
+  pointer-events: none;
+/* CSS PROPERTY: "animation" is set to "codeBlink 1.35s steps(1) infinite". */
+  animation: codeBlink 1.35s steps(1) infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".brand-loader.is-exiting". */
+.brand-loader.is-exiting {
+/* CSS PROPERTY: "opacity" is set to "0". */
+  opacity: 0;
+/* CSS PROPERTY: "visibility" is set to "hidden". */
+  visibility: hidden;
+/* CSS PROPERTY: "pointer-events" is set to "none". */
+  pointer-events: none;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-mark". */
+.loader-mark {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "z-index" is set to "1". */
+  z-index: 1;
+/* CSS PROPERTY: "width" is set to "min(84vw, 560px)". */
+  width: min(84vw, 560px);
+/* CSS PROPERTY: "text-align" is set to "center". */
+  text-align: center;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-mark > span". */
+.loader-mark > span {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "width" is set to "88px". */
+  width: 88px;
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "margin" is set to "0 auto 28px". */
+  margin: 0 auto 28px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line-strong)". */
+  border: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "font" is set to "400 2.2rem var(--serif)". */
+  font: 400 2.2rem var(--serif);
+/* CSS PROPERTY: "animation" is set to "loaderMark 1.4s cubic-bezier(.22,.61,.36,1) both". */
+  animation: loaderMark 1.4s cubic-bezier(.22,.61,.36,1) both;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-name". */
+.loader-name {
+/* CSS PROPERTY: "font" is set to "400 clamp(3.2rem, 10vw, 7.5rem)/0.9 var(--serif)". */
+  font: 400 clamp(3.2rem, 10vw, 7.5rem)/0.9 var(--serif);
+/* CSS PROPERTY: "letter-spacing" is set to "-0.06em". */
+  letter-spacing: -0.06em;
+/* CSS PROPERTY: "animation" is set to "loaderName 1.25s cubic-bezier(.22,.61,.36,1) 0.12s both". */
+  animation: loaderName 1.25s cubic-bezier(.22,.61,.36,1) 0.12s both;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-name em". */
+.loader-name em {
+/* CSS PROPERTY: "color" is set to "var(--pink)". */
+  color: var(--pink);
+/* CSS PROPERTY: "font-weight" is set to "400". */
+  font-weight: 400;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-line". */
+.loader-line {
+/* CSS PROPERTY: "width" is set to "min(360px, 78%)". */
+  width: min(360px, 78%);
+/* CSS PROPERTY: "height" is set to "1px". */
+  height: 1px;
+/* CSS PROPERTY: "margin" is set to "30px auto 18px". */
+  margin: 30px auto 18px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "background" is set to "var(--line)". */
+  background: var(--line);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-line i". */
+.loader-line i {
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "width" is set to "100%". */
+  width: 100%;
+/* CSS PROPERTY: "height" is set to "100%". */
+  height: 100%;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "transform-origin" is set to "left". */
+  transform-origin: left;
+/* CSS PROPERTY: "animation" is set to "loaderLine 1.45s cubic-bezier(.22,.61,.36,1) 0.25s both". */
+  animation: loaderLine 1.45s cubic-bezier(.22,.61,.36,1) 0.25s both;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-mark p". */
+.loader-mark p {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.65rem var(--mono)". */
+  font: 0.65rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.12em". */
+  letter-spacing: 0.12em;
+/* CSS PROPERTY: "animation" is set to "loaderFade 0.7s ease 0.55s both". */
+  animation: loaderFade 0.7s ease 0.55s both;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-progress". */
+.loader-progress {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "z-index" is set to "3". */
+  z-index: 3;
+/* CSS PROPERTY: "left" is set to "50%". */
+  left: 50%;
+/* CSS PROPERTY: "bottom" is set to "clamp(105px, 15vh, 140px)". */
+  bottom: clamp(105px, 15vh, 140px);
+/* CSS PROPERTY: "width" is set to "min(360px, 70vw)". */
+  width: min(360px, 70vw);
+/* CSS PROPERTY: "transform" is set to "translateX(-50%)". */
+  transform: translateX(-50%);
+/* CSS PROPERTY: "text-align" is set to "center". */
+  text-align: center;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-progress-track". */
+.loader-progress-track {
+/* CSS PROPERTY: "height" is set to "2px". */
+  height: 2px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "background" is set to "var(--line)". */
+  background: var(--line);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-progress-track i". */
+.loader-progress-track i {
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "width" is set to "0". */
+  width: 0;
+/* CSS PROPERTY: "height" is set to "100%". */
+  height: 100%;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "transition" is set to "width 0.12s linear". */
+  transition: width 0.12s linear;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-progress span". */
+.loader-progress span {
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "margin-top" is set to "9px". */
+  margin-top: 9px;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.58rem var(--mono)". */
+  font: 0.58rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.1em". */
+  letter-spacing: 0.1em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".loader-progress b". */
+.loader-progress b {
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font-weight" is set to "400". */
+  font-weight: 400;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to "::selection". */
+::selection { background: var(--acid); color: var(--ink); }
+/* STYLE RULE: Apply the declarations in this one-line rule to "a". */
+a { color: inherit; }
+
+/* STYLE RULE: Apply the following declarations to ".scroll-progress". */
+.scroll-progress {
+/* CSS PROPERTY: "position" is set to "fixed". */
+  position: fixed;
+/* CSS PROPERTY: "top" is set to "0". */
+  top: 0;
+/* CSS PROPERTY: "left" is set to "0". */
+  left: 0;
+/* CSS PROPERTY: "z-index" is set to "1200". */
+  z-index: 1200;
+/* CSS PROPERTY: "width" is set to "0". */
+  width: 0;
+/* CSS PROPERTY: "height" is set to "3px". */
+  height: 3px;
+/* CSS PROPERTY: "background" is set to "linear-gradient(90deg, var(--acid), var(--pink))". */
+  background: linear-gradient(90deg, var(--acid), var(--pink));
+/* CSS PROPERTY: "box-shadow" is set to "0 0 14px rgba(122,46,58,0.55)". */
+  box-shadow: 0 0 14px rgba(122,46,58,0.55);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".site-header". */
+.site-header {
+/* CSS PROPERTY: "position" is set to "sticky". */
+  position: sticky;
+/* CSS PROPERTY: "top" is set to "15px". */
+  top: 15px;
+/* CSS PROPERTY: "z-index" is set to "900". */
+  z-index: 900;
+/* CSS PROPERTY: "padding" is set to "0 24px". */
+  padding: 0 24px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".nav-bar". */
+.nav-bar {
+/* CSS PROPERTY: "max-width" is set to "1180px". */
+  max-width: 1180px;
+/* CSS PROPERTY: "margin" is set to "0 auto". */
+  margin: 0 auto;
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "justify-content" is set to "space-between". */
+  justify-content: space-between;
+/* CSS PROPERTY: "gap" is set to "30px". */
+  gap: 30px;
+/* CSS PROPERTY: "padding" is set to "12px 18px". */
+  padding: 12px 18px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "background" is set to "rgba(250,246,245,0.90)". */
+  background: rgba(250,246,245,0.90);
+/* CSS PROPERTY: "backdrop-filter" is set to "blur(16px)". */
+  backdrop-filter: blur(16px);
+/* CSS PROPERTY: "box-shadow" is set to "0 12px 40px rgba(36,23,25,0.10)". */
+  box-shadow: 0 12px 40px rgba(36,23,25,0.10);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".brand". */
+.brand {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "gap" is set to "10px". */
+  gap: 10px;
+/* CSS PROPERTY: "text-decoration" is set to "none". */
+  text-decoration: none;
+/* CSS PROPERTY: "font" is set to "700 0.78rem var(--mono)". */
+  font: 700 0.78rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".brand > span:first-child". */
+.brand > span:first-child {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "width" is set to "34px". */
+  width: 34px;
+/* CSS PROPERTY: "height" is set to "34px". */
+  height: 34px;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "animation" is set to "monogramPulse 3.2s ease-in-out infinite". */
+  animation: monogramPulse 3.2s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".nav-links". */
+.nav-links {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "gap" is set to "clamp(18px, 3vw, 34px)". */
+  gap: clamp(18px, 3vw, 34px);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".nav-links a". */
+.nav-links a {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "padding" is set to "6px 0". */
+  padding: 6px 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "text-decoration" is set to "none". */
+  text-decoration: none;
+/* CSS PROPERTY: "font" is set to "0.72rem var(--mono)". */
+  font: 0.72rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".nav-links a::after". */
+.nav-links a::after {
+/* CSS PROPERTY: "content" is set to """". */
+  content: "";
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "left" is set to "0". */
+  left: 0;
+/* CSS PROPERTY: "right" is set to "100%". */
+  right: 100%;
+/* CSS PROPERTY: "bottom" is set to "0". */
+  bottom: 0;
+/* CSS PROPERTY: "height" is set to "2px". */
+  height: 2px;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "transition" is set to "right 0.22s ease". */
+  transition: right 0.22s ease;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.nav-links a:hover,
+/* STYLE RULE: Apply the following declarations to ".nav-links a.active". */
+.nav-links a.active {
+/* CSS PROPERTY: "color" is set to "var(--paper)". */
+  color: var(--paper);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.nav-links a:hover::after,
+/* STYLE RULE: Apply the declarations in this one-line rule to ".nav-links a.active::after". */
+.nav-links a.active::after { right: 0; }
+
+.page-shell,
+/* STYLE RULE: Apply the following declarations to ".site-footer". */
+.site-footer {
+/* CSS PROPERTY: "max-width" is set to "1180px". */
+  max-width: 1180px;
+/* CSS PROPERTY: "margin" is set to "0 auto". */
+  margin: 0 auto;
+/* CSS PROPERTY: "padding-left" is set to "30px". */
+  padding-left: 30px;
+/* CSS PROPERTY: "padding-right" is set to "30px". */
+  padding-right: 30px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.page-section,
+/* STYLE RULE: Apply the following declarations to ".content-page". */
+.content-page {
+/* CSS PROPERTY: "min-height" is set to "calc(100vh - 86px)". */
+  min-height: calc(100vh - 86px);
+/* CSS PROPERTY: "padding-top" is set to "clamp(70px, 9vw, 120px)". */
+  padding-top: clamp(70px, 9vw, 120px);
+/* CSS PROPERTY: "padding-bottom" is set to "70px". */
+  padding-bottom: 70px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".eyebrow". */
+.eyebrow {
+/* CSS PROPERTY: "margin" is set to "0 0 22px". */
+  margin: 0 0 22px;
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font" is set to "0.68rem var(--mono)". */
+  font: 0.68rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.12em". */
+  letter-spacing: 0.12em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero". */
+.hero {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1.05fr 0.95fr". */
+  grid-template-columns: 1.05fr 0.95fr;
+/* CSS PROPERTY: "gap" is set to "clamp(35px, 8vw, 100px)". */
+  gap: clamp(35px, 8vw, 100px);
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.hero h1,
+.page-heading h1,
+/* STYLE RULE: Apply the following declarations to ".contact-page h1". */
+.contact-page h1 {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "font" is set to "400 clamp(4.6rem, 11vw, 9.8rem)/0.82 var(--serif)". */
+  font: 400 clamp(4.6rem, 11vw, 9.8rem)/0.82 var(--serif);
+/* CSS PROPERTY: "letter-spacing" is set to "-0.07em". */
+  letter-spacing: -0.07em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.hero h1 em,
+.page-heading h1 em,
+/* STYLE RULE: Apply the following declarations to ".contact-page h1 em". */
+.contact-page h1 em {
+/* CSS PROPERTY: "color" is set to "var(--pink)". */
+  color: var(--pink);
+/* CSS PROPERTY: "font-weight" is set to "400". */
+  font-weight: 400;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero-summary". */
+.hero-summary {
+/* CSS PROPERTY: "max-width" is set to "580px". */
+  max-width: 580px;
+/* CSS PROPERTY: "margin" is set to "34px 0 28px". */
+  margin: 34px 0 28px;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font-size" is set to "clamp(1rem, 2vw, 1.15rem)". */
+  font-size: clamp(1rem, 2vw, 1.15rem);
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".arrow-link". */
+.arrow-link {
+/* CSS PROPERTY: "display" is set to "inline-flex". */
+  display: inline-flex;
+/* CSS PROPERTY: "gap" is set to "18px". */
+  gap: 18px;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "padding-bottom" is set to "7px". */
+  padding-bottom: 7px;
+/* CSS PROPERTY: "border-bottom" is set to "1px solid var(--paper)". */
+  border-bottom: 1px solid var(--paper);
+/* CSS PROPERTY: "text-decoration" is set to "none". */
+  text-decoration: none;
+/* CSS PROPERTY: "font" is set to "0.72rem var(--mono)". */
+  font: 0.72rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".arrow-link span". */
+.arrow-link span {
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "animation" is set to "arrowNudge 1.8s ease-in-out infinite". */
+  animation: arrowNudge 1.8s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero-visual". */
+.hero-visual {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "background" is set to "". */
+  background:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle, rgba(152,85,95,0.17), transparent 64%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    var(--ink-soft);
+/* CSS PROPERTY: "animation" is set to "heroFloat 5.5s ease-in-out infinite". */
+  animation: heroFloat 5.5s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.hero-visual::before,
+/* STYLE RULE: Apply the following declarations to ".hero-visual::after". */
+.hero-visual::after {
+/* CSS PROPERTY: "content" is set to """". */
+  content: "";
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "inset" is set to "10%". */
+  inset: 10%;
+/* CSS PROPERTY: "border" is set to "1px dashed var(--line-strong)". */
+  border: 1px dashed var(--line-strong);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "animation" is set to "ringSpin 18s linear infinite". */
+  animation: ringSpin 18s linear infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero-visual::after". */
+.hero-visual::after {
+/* CSS PROPERTY: "inset" is set to "27%". */
+  inset: 27%;
+/* CSS PROPERTY: "border-style" is set to "solid". */
+  border-style: solid;
+/* CSS PROPERTY: "animation-direction" is set to "reverse". */
+  animation-direction: reverse;
+/* CSS PROPERTY: "animation-duration" is set to "11s". */
+  animation-duration: 11s;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero-monogram". */
+.hero-monogram {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "z-index" is set to "2". */
+  z-index: 2;
+/* CSS PROPERTY: "width" is set to "42%". */
+  width: 42%;
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "background" is set to "". */
+  background:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 34% 28%, #B66A73 0 8%, transparent 9%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 64% 65%, rgba(36,23,25,0.15) 0 12%, transparent 13%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 38% 72%, rgba(250,246,245,0.17) 0 7%, transparent 8%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 35% 25%, var(--pink), var(--acid) 68%);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "font" is set to "400 clamp(2.5rem, 7vw, 5.5rem) var(--serif)". */
+  font: 400 clamp(2.5rem, 7vw, 5.5rem) var(--serif);
+/* CSS PROPERTY: "transform" is set to "rotate(-4deg)". */
+  transform: rotate(-4deg);
+/* CSS PROPERTY: "box-shadow" is set to "". */
+  box-shadow:
+    0 0 28px rgba(152,85,95,0.38),
+    0 0 72px rgba(122,46,58,0.22),
+    18px 18px 0 rgba(152,85,95,0.16);
+/* CSS PROPERTY: "animation" is set to "monogramPulse 7s ease-in-out infinite". */
+  animation: monogramPulse 7s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word". */
+.orbit-word {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "z-index" is set to "3". */
+  z-index: 3;
+/* CSS PROPERTY: "inset" is set to "0". */
+  inset: 0;
+/* CSS PROPERTY: "pointer-events" is set to "none". */
+  pointer-events: none;
+/* CSS PROPERTY: "animation" is set to "orbitSpin 14s linear infinite". */
+  animation: orbitSpin 14s linear infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word span". */
+.orbit-word span {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "top" is set to "1%". */
+  top: 1%;
+/* CSS PROPERTY: "left" is set to "50%". */
+  left: 50%;
+/* CSS PROPERTY: "width" is set to "clamp(66px, 15%, 92px)". */
+  width: clamp(66px, 15%, 92px);
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line-strong)". */
+  border: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "background" is set to "". */
+  background:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 32% 27%, rgba(250,246,245,0.55), transparent 18%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    var(--pink);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "font" is set to "0.62rem var(--mono)". */
+  font: 0.62rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.08em". */
+  letter-spacing: 0.08em;
+/* CSS PROPERTY: "box-shadow" is set to "". */
+  box-shadow:
+    inset -8px -9px 0 rgba(36,23,25,0.11),
+    0 8px 18px rgba(36,23,25,0.16);
+/* CSS PROPERTY: "transform" is set to "translateX(-50%)". */
+  transform: translateX(-50%);
+/* CSS PROPERTY: "animation" is set to "counterOrbit 14s linear infinite". */
+  animation: counterOrbit 14s linear infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word-one". */
+.orbit-word-one {
+/* CSS PROPERTY: "--start" is set to "0deg". */
+  --start: 0deg;
+/* CSS PROPERTY: "--counter" is set to "0deg". */
+  --counter: 0deg;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word-two". */
+.orbit-word-two {
+/* CSS PROPERTY: "--start" is set to "120deg". */
+  --start: 120deg;
+/* CSS PROPERTY: "--counter" is set to "-120deg". */
+  --counter: -120deg;
+/* CSS PROPERTY: "animation-delay" is set to "-4.7s". */
+  animation-delay: -4.7s;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word-three". */
+.orbit-word-three {
+/* CSS PROPERTY: "--start" is set to "240deg". */
+  --start: 240deg;
+/* CSS PROPERTY: "--counter" is set to "-240deg". */
+  --counter: -240deg;
+/* CSS PROPERTY: "animation-delay" is set to "-9.3s". */
+  animation-delay: -9.3s;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word-two span". */
+.orbit-word-two span {
+/* CSS PROPERTY: "width" is set to "clamp(72px, 17%, 104px)". */
+  width: clamp(72px, 17%, 104px);
+/* CSS PROPERTY: "background" is set to "". */
+  background:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 32% 27%, rgba(250,246,245,0.42), transparent 18%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    var(--acid);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".orbit-word-three span". */
+.orbit-word-three span {
+/* CSS PROPERTY: "width" is set to "clamp(60px, 13%, 82px)". */
+  width: clamp(60px, 13%, 82px);
+/* CSS PROPERTY: "background" is set to "". */
+  background:
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    radial-gradient(circle at 32% 27%, rgba(250,246,245,0.48), transparent 18%),
+/* CONTINUED VALUE: This line continues the previous CSS value. */
+    var(--ink-soft);
+/* CSS PROPERTY: "color" is set to "var(--paper)". */
+  color: var(--paper);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".orbit-word-two span". */
+.orbit-word-two span { animation-delay: -4.7s; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".orbit-word-three span". */
+.orbit-word-three span { animation-delay: -9.3s; }
+
+/* STYLE RULE: Apply the following declarations to ".hero-index". */
+.hero-index {
+/* CSS PROPERTY: "grid-column" is set to "1 / -1". */
+  grid-column: 1 / -1;
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "gap" is set to "14px". */
+  gap: 14px;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.62rem var(--mono)". */
+  font: 0.62rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero-index i". */
+.hero-index i {
+/* CSS PROPERTY: "width" is set to "90px". */
+  width: 90px;
+/* CSS PROPERTY: "height" is set to "1px". */
+  height: 1px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "background" is set to "var(--line)". */
+  background: var(--line);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hero-index i::after". */
+.hero-index i::after {
+/* CSS PROPERTY: "content" is set to """". */
+  content: "";
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "width" is set to "35%". */
+  width: 35%;
+/* CSS PROPERTY: "height" is set to "100%". */
+  height: 100%;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "animation" is set to "indexScan 2.4s ease-in-out infinite". */
+  animation: indexScan 2.4s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".motion-ticker". */
+.motion-ticker {
+/* CSS PROPERTY: "width" is set to "calc(100vw - 10px)". */
+  width: calc(100vw - 10px);
+/* CSS PROPERTY: "margin-left" is set to "calc(50% - 50vw + 5px)". */
+  margin-left: calc(50% - 50vw + 5px);
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "border-top" is set to "1px solid var(--line-strong)". */
+  border-top: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-bottom" is set to "1px solid var(--line-strong)". */
+  border-bottom: 1px solid var(--line-strong);
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".ticker-track". */
+.ticker-track {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "width" is set to "max-content". */
+  width: max-content;
+/* CSS PROPERTY: "animation" is set to "tickerMove 24s linear infinite". */
+  animation: tickerMove 24s linear infinite;
+/* CSS PROPERTY: "will-change" is set to "transform". */
+  will-change: transform;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".ticker-track:hover". */
+.ticker-track:hover {
+/* CSS PROPERTY: "animation-play-state" is set to "paused". */
+  animation-play-state: paused;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".ticker-track span". */
+.ticker-track span {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "flex" is set to "0 0 auto". */
+  flex: 0 0 auto;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "gap" is set to "28px". */
+  gap: 28px;
+/* CSS PROPERTY: "padding" is set to "15px 14px". */
+  padding: 15px 14px;
+/* CSS PROPERTY: "white-space" is set to "nowrap". */
+  white-space: nowrap;
+/* CSS PROPERTY: "font" is set to "0.68rem var(--mono)". */
+  font: 0.68rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.09em". */
+  letter-spacing: 0.09em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".ticker-track i". */
+.ticker-track i {
+/* CSS PROPERTY: "color" is set to "rgba(250,246,245,0.55)". */
+  color: rgba(250,246,245,0.55);
+/* CSS PROPERTY: "font-style" is set to "normal". */
+  font-style: normal;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-section". */
+.about-section {
+/* CSS PROPERTY: "padding-top" is set to "clamp(90px, 12vw, 150px)". */
+  padding-top: clamp(90px, 12vw, 150px);
+/* CSS PROPERTY: "padding-bottom" is set to "clamp(80px, 10vw, 120px)". */
+  padding-bottom: clamp(80px, 10vw, 120px);
+/* CSS PROPERTY: "border-top" is set to "1px solid var(--line-strong)". */
+  border-top: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-heading". */
+.about-heading {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1.1fr 0.55fr". */
+  grid-template-columns: 1.1fr 0.55fr;
+/* CSS PROPERTY: "gap" is set to "60px". */
+  gap: 60px;
+/* CSS PROPERTY: "align-items" is set to "end". */
+  align-items: end;
+/* CSS PROPERTY: "margin-bottom" is set to "64px". */
+  margin-bottom: 64px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-heading .eyebrow". */
+.about-heading .eyebrow {
+/* CSS PROPERTY: "grid-column" is set to "1 / -1". */
+  grid-column: 1 / -1;
+/* CSS PROPERTY: "margin-bottom" is set to "-25px". */
+  margin-bottom: -25px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-heading h2". */
+.about-heading h2 {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "font" is set to "400 clamp(3.5rem, 8vw, 7rem)/0.9 var(--serif)". */
+  font: 400 clamp(3.5rem, 8vw, 7rem)/0.9 var(--serif);
+/* CSS PROPERTY: "letter-spacing" is set to "-0.055em". */
+  letter-spacing: -0.055em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-heading h2 em". */
+.about-heading h2 em {
+/* CSS PROPERTY: "color" is set to "var(--pink)". */
+  color: var(--pink);
+/* CSS PROPERTY: "font-weight" is set to "400". */
+  font-weight: 400;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-heading > p:last-child". */
+.about-heading > p:last-child {
+/* CSS PROPERTY: "margin" is set to "0 0 8px". */
+  margin: 0 0 8px;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".about-grid". */
+.about-grid {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 1fr". */
+  grid-template-columns: 1fr 1fr;
+/* CSS PROPERTY: "gap" is set to "16px". */
+  gap: 16px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".fact-card". */
+.fact-card {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "min-height" is set to "210px". */
+  min-height: 210px;
+/* CSS PROPERTY: "padding" is set to "28px". */
+  padding: 28px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "background" is set to "var(--ink-soft)". */
+  background: var(--ink-soft);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".fact-card::after". */
+.fact-card::after {
+/* CSS PROPERTY: "content" is set to """". */
+  content: "";
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "right" is set to "-45px". */
+  right: -45px;
+/* CSS PROPERTY: "bottom" is set to "-45px". */
+  bottom: -45px;
+/* CSS PROPERTY: "width" is set to "120px". */
+  width: 120px;
+/* CSS PROPERTY: "height" is set to "120px". */
+  height: 120px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line-strong)". */
+  border: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "animation" is set to "factRipple 4.5s ease-out infinite". */
+  animation: factRipple 4.5s ease-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.fact-card > span,
+/* STYLE RULE: Apply the following declarations to ".application-note .eyebrow". */
+.application-note .eyebrow {
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "margin" is set to "0 0 18px". */
+  margin: 0 0 18px;
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font" is set to "0.65rem var(--mono)". */
+  font: 0.65rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.1em". */
+  letter-spacing: 0.1em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".fact-card strong". */
+.fact-card strong {
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "margin-bottom" is set to "14px". */
+  margin-bottom: 14px;
+/* CSS PROPERTY: "font" is set to "400 clamp(2.2rem, 5vw, 4.2rem)/1 var(--serif)". */
+  font: 400 clamp(2.2rem, 5vw, 4.2rem)/1 var(--serif);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".fact-card p". */
+.fact-card p {
+/* CSS PROPERTY: "max-width" is set to "440px". */
+  max-width: 440px;
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.65". */
+  line-height: 1.65;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".fact-card-wide". */
+.fact-card-wide {
+/* CSS PROPERTY: "grid-column" is set to "1 / -1". */
+  grid-column: 1 / -1;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hobby-row". */
+.hobby-row {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 1fr". */
+  grid-template-columns: 1fr 1fr;
+/* CSS PROPERTY: "gap" is set to "45px". */
+  gap: 45px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".hobby-row strong". */
+.hobby-row strong {
+/* CSS PROPERTY: "font-size" is set to "clamp(1.8rem, 4vw, 3.2rem)". */
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".language-row". */
+.language-row {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "repeat(3, 1fr)". */
+  grid-template-columns: repeat(3, 1fr);
+/* CSS PROPERTY: "gap" is set to "35px". */
+  gap: 35px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".language-row strong". */
+.language-row strong {
+/* CSS PROPERTY: "font-size" is set to "clamp(1.7rem, 3.5vw, 3rem)". */
+  font-size: clamp(1.7rem, 3.5vw, 3rem);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".language-row p". */
+.language-row p {
+/* CSS PROPERTY: "margin-top" is set to "8px". */
+  margin-top: 8px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-note". */
+.application-note {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "0.55fr 1fr". */
+  grid-template-columns: 0.55fr 1fr;
+/* CSS PROPERTY: "gap" is set to "60px". */
+  gap: 60px;
+/* CSS PROPERTY: "align-items" is set to "start". */
+  align-items: start;
+/* CSS PROPERTY: "margin-top" is set to "16px". */
+  margin-top: 16px;
+/* CSS PROPERTY: "padding" is set to "clamp(34px, 6vw, 70px)". */
+  padding: clamp(34px, 6vw, 70px);
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-note .eyebrow". */
+.application-note .eyebrow {
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "opacity" is set to "0.72". */
+  opacity: 0.72;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-note h3". */
+.application-note h3 {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "font" is set to "400 clamp(2.2rem, 5vw, 4.2rem)/1 var(--serif)". */
+  font: 400 clamp(2.2rem, 5vw, 4.2rem)/1 var(--serif);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-note > p". */
+.application-note > p {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-checklist". */
+.application-checklist {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "0.55fr 1fr". */
+  grid-template-columns: 0.55fr 1fr;
+/* CSS PROPERTY: "gap" is set to "60px". */
+  gap: 60px;
+/* CSS PROPERTY: "align-items" is set to "start". */
+  align-items: start;
+/* CSS PROPERTY: "padding" is set to "28px 0". */
+  padding: 28px 0;
+/* CSS PROPERTY: "border-bottom" is set to "1px solid var(--line-strong)". */
+  border-bottom: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".achievement-row". */
+.achievement-row {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 1fr". */
+  grid-template-columns: 1fr 1fr;
+/* CSS PROPERTY: "gap" is set to "16px". */
+  gap: 16px;
+/* CSS PROPERTY: "margin-top" is set to "16px". */
+  margin-top: 16px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".achievement-row .application-checklist". */
+.achievement-row .application-checklist {
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr". */
+  grid-template-columns: 1fr;
+/* CSS PROPERTY: "align-content" is set to "start". */
+  align-content: start;
+/* CSS PROPERTY: "padding" is set to "28px". */
+  padding: 28px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-checklist > p". */
+.application-checklist > p {
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.68rem var(--mono)". */
+  font: 0.68rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.08em". */
+  letter-spacing: 0.08em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-checklist > div". */
+.application-checklist > div {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "flex-wrap" is set to "wrap". */
+  flex-wrap: wrap;
+/* CSS PROPERTY: "gap" is set to "8px". */
+  gap: 8px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".application-checklist span". */
+.application-checklist span {
+/* CSS PROPERTY: "padding" is set to "8px 10px". */
+  padding: 8px 10px;
+/* CSS PROPERTY: "border" is set to "1px dashed var(--line-strong)". */
+  border: 1px dashed var(--line-strong);
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.62rem var(--mono)". */
+  font: 0.62rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".page-heading". */
+.page-heading {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1.15fr 0.55fr". */
+  grid-template-columns: 1.15fr 0.55fr;
+/* CSS PROPERTY: "gap" is set to "60px". */
+  gap: 60px;
+/* CSS PROPERTY: "align-items" is set to "end". */
+  align-items: end;
+/* CSS PROPERTY: "margin-bottom" is set to "70px". */
+  margin-bottom: 70px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".page-heading .eyebrow". */
+.page-heading .eyebrow {
+/* CSS PROPERTY: "grid-column" is set to "1 / -1". */
+  grid-column: 1 / -1;
+/* CSS PROPERTY: "margin-bottom" is set to "-25px". */
+  margin-bottom: -25px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".page-heading h1". */
+.page-heading h1 {
+/* CSS PROPERTY: "font-size" is set to "clamp(3.8rem, 8vw, 7.5rem)". */
+  font-size: clamp(3.8rem, 8vw, 7.5rem);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".page-heading > p:last-child". */
+.page-heading > p:last-child {
+/* CSS PROPERTY: "margin" is set to "0 0 10px". */
+  margin: 0 0 10px;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".filter-bar". */
+.filter-bar {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "flex-wrap" is set to "wrap". */
+  flex-wrap: wrap;
+/* CSS PROPERTY: "gap" is set to "9px". */
+  gap: 9px;
+/* CSS PROPERTY: "margin-bottom" is set to "30px". */
+  margin-bottom: 30px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".filter-btn". */
+.filter-btn {
+/* CSS PROPERTY: "padding" is set to "10px 14px". */
+  padding: 10px 14px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "background" is set to "transparent". */
+  background: transparent;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.68rem var(--mono)". */
+  font: 0.68rem var(--mono);
+/* CSS PROPERTY: "cursor" is set to "pointer". */
+  cursor: pointer;
+/* CSS PROPERTY: "transition" is set to "0.2s ease". */
+  transition: 0.2s ease;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.filter-btn:hover,
+/* STYLE RULE: Apply the following declarations to ".filter-btn.active". */
+.filter-btn.active {
+/* CSS PROPERTY: "border-color" is set to "var(--acid)". */
+  border-color: var(--acid);
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".project-list". */
+.project-list {
+/* CSS PROPERTY: "border-top" is set to "1px solid var(--line-strong)". */
+  border-top: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".project". */
+.project {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "minmax(230px, 0.45fr) 1fr". */
+  grid-template-columns: minmax(230px, 0.45fr) 1fr;
+/* CSS PROPERTY: "gap" is set to "clamp(30px, 6vw, 70px)". */
+  gap: clamp(30px, 6vw, 70px);
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "padding" is set to "38px 0". */
+  padding: 38px 0;
+/* CSS PROPERTY: "border-bottom" is set to "1px solid var(--line-strong)". */
+  border-bottom: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".project.is-hidden". */
+.project.is-hidden { display: none; }
+
+/* STYLE RULE: Apply the following declarations to ".project-preview". */
+.project-preview {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "min-height" is set to "220px". */
+  min-height: 220px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "transition" is set to "transform 0.35s ease". */
+  transition: transform 0.35s ease;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".project:hover .project-preview". */
+.project:hover .project-preview {
+/* CSS PROPERTY: "transform" is set to "rotate(-1deg) translateY(-5px)". */
+  transform: rotate(-1deg) translateY(-5px);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-web". */
+.preview-web { padding: 22px; background: var(--ink-soft); }
+
+/* STYLE RULE: Apply the following declarations to ".preview-window". */
+.preview-window {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "gap" is set to "6px". */
+  gap: 6px;
+/* CSS PROPERTY: "height" is set to "34px". */
+  height: 34px;
+/* CSS PROPERTY: "padding" is set to "0 10px". */
+  padding: 0 10px;
+/* CSS PROPERTY: "background" is set to "var(--ink)". */
+  background: var(--ink);
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.55rem var(--mono)". */
+  font: 0.55rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".preview-window i". */
+.preview-window i {
+/* CSS PROPERTY: "width" is set to "7px". */
+  width: 7px;
+/* CSS PROPERTY: "height" is set to "7px". */
+  height: 7px;
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "background" is set to "var(--pink)". */
+  background: var(--pink);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-window span". */
+.preview-window span { margin-left: auto; }
+
+/* STYLE RULE: Apply the following declarations to ".preview-grid". */
+.preview-grid {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 1fr". */
+  grid-template-columns: 1fr 1fr;
+/* CSS PROPERTY: "gap" is set to "9px". */
+  gap: 9px;
+/* CSS PROPERTY: "height" is set to "140px". */
+  height: 140px;
+/* CSS PROPERTY: "padding-top" is set to "15px". */
+  padding-top: 15px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".preview-grid i". */
+.preview-grid i {
+/* CSS PROPERTY: "border" is set to "1px solid var(--line-strong)". */
+  border: 1px solid var(--line-strong);
+/* CSS PROPERTY: "background" is set to "rgba(152,85,95,0.08)". */
+  background: rgba(152,85,95,0.08);
+/* CSS PROPERTY: "animation" is set to "previewPulse 3.2s ease-in-out infinite". */
+  animation: previewPulse 3.2s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-grid i:nth-child(2)". */
+.preview-grid i:nth-child(2) { animation-delay: -0.8s; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-grid i:nth-child(3)". */
+.preview-grid i:nth-child(3) { animation-delay: -1.6s; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-grid i:nth-child(4)". */
+.preview-grid i:nth-child(4) { animation-delay: -2.4s; }
+
+/* STYLE RULE: Apply the following declarations to ".preview-js". */
+.preview-js {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "background" is set to "var(--pink)". */
+  background: var(--pink);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".preview-js > span". */
+.preview-js > span {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "z-index" is set to "1". */
+  z-index: 1;
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "font" is set to "700 clamp(4rem, 9vw, 7rem) var(--mono)". */
+  font: 700 clamp(4rem, 9vw, 7rem) var(--mono);
+/* CSS PROPERTY: "animation" is set to "jsBob 3.4s ease-in-out infinite". */
+  animation: jsBob 3.4s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".preview-dots". */
+.preview-dots {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "inset" is set to "0". */
+  inset: 0;
+/* CSS PROPERTY: "opacity" is set to "0.22". */
+  opacity: 0.22;
+/* CSS PROPERTY: "background-image" is set to "radial-gradient(var(--ink) 1.5px, transparent 1.5px)". */
+  background-image: radial-gradient(var(--ink) 1.5px, transparent 1.5px);
+/* CSS PROPERTY: "background-size" is set to "15px 15px". */
+  background-size: 15px 15px;
+/* CSS PROPERTY: "animation" is set to "dotsMove 5s linear infinite". */
+  animation: dotsMove 5s linear infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".preview-path". */
+.preview-path {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".path-grid". */
+.path-grid {
+/* CSS PROPERTY: "width" is set to "72%". */
+  width: 72%;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "repeat(9, 1fr)". */
+  grid-template-columns: repeat(9, 1fr);
+/* CSS PROPERTY: "gap" is set to "3px". */
+  gap: 3px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".path-grid i". */
+.path-grid i {
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "background" is set to "var(--ink-soft)". */
+  background: var(--ink-soft);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.path-grid i:nth-child(3n),
+.path-grid i:nth-child(11),
+/* STYLE RULE: Apply the following declarations to ".path-grid i:nth-child(21)". */
+.path-grid i:nth-child(21) {
+/* CSS PROPERTY: "background" is set to "var(--pink)". */
+  background: var(--pink);
+/* CSS PROPERTY: "animation" is set to "pathFlash 2.2s ease-in-out infinite alternate". */
+  animation: pathFlash 2.2s ease-in-out infinite alternate;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".preview-path b". */
+.preview-path b {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "width" is set to "24px". */
+  width: 24px;
+/* CSS PROPERTY: "height" is set to "24px". */
+  height: 24px;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "place-items" is set to "center". */
+  place-items: center;
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "background" is set to "var(--ink)". */
+  background: var(--ink);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "font" is set to "0.65rem var(--mono)". */
+  font: 0.65rem var(--mono);
+/* CSS PROPERTY: "animation" is set to "markerPulse 2s ease-in-out infinite". */
+  animation: markerPulse 2s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-path b:first-of-type". */
+.preview-path b:first-of-type { left: 25px; top: 30px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".preview-path b:last-of-type". */
+.preview-path b:last-of-type { right: 25px; bottom: 30px; background: var(--pink); }
+
+/* STYLE RULE: Apply the following declarations to ".project-copy > p". */
+.project-copy > p {
+/* CSS PROPERTY: "margin" is set to "0 0 12px". */
+  margin: 0 0 12px;
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font" is set to "0.63rem var(--mono)". */
+  font: 0.63rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+/* CSS PROPERTY: "letter-spacing" is set to "0.1em". */
+  letter-spacing: 0.1em;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".project-copy h2". */
+.project-copy h2 {
+/* CSS PROPERTY: "margin" is set to "0 0 16px". */
+  margin: 0 0 16px;
+/* CSS PROPERTY: "font" is set to "400 clamp(2rem, 4vw, 3.5rem) var(--serif)". */
+  font: 400 clamp(2rem, 4vw, 3.5rem) var(--serif);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".project-copy > span". */
+.project-copy > span {
+/* CSS PROPERTY: "display" is set to "block". */
+  display: block;
+/* CSS PROPERTY: "max-width" is set to "670px". */
+  max-width: 670px;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".tags". */
+.tags {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "flex-wrap" is set to "wrap". */
+  flex-wrap: wrap;
+/* CSS PROPERTY: "gap" is set to "7px". */
+  gap: 7px;
+/* CSS PROPERTY: "margin-top" is set to "20px". */
+  margin-top: 20px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".tags i". */
+.tags i {
+/* CSS PROPERTY: "padding" is set to "6px 8px". */
+  padding: 6px 8px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "normal 0.62rem var(--mono)". */
+  font: normal 0.62rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-grid". */
+.skill-grid {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 1fr". */
+  grid-template-columns: 1fr 1fr;
+/* CSS PROPERTY: "border-top" is set to "1px solid var(--line-strong)". */
+  border-top: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-left" is set to "1px solid var(--line-strong)". */
+  border-left: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-card". */
+.skill-card {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "55px 1fr". */
+  grid-template-columns: 55px 1fr;
+/* CSS PROPERTY: "gap" is set to "20px". */
+  gap: 20px;
+/* CSS PROPERTY: "min-height" is set to "270px". */
+  min-height: 270px;
+/* CSS PROPERTY: "padding" is set to "30px". */
+  padding: 30px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+/* CSS PROPERTY: "border-right" is set to "1px solid var(--line-strong)". */
+  border-right: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-bottom" is set to "1px solid var(--line-strong)". */
+  border-bottom: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-number". */
+.skill-number {
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font" is set to "0.68rem var(--mono)". */
+  font: 0.68rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-card h2". */
+.skill-card h2 {
+/* CSS PROPERTY: "margin" is set to "0 0 14px". */
+  margin: 0 0 14px;
+/* CSS PROPERTY: "font" is set to "400 clamp(1.8rem, 3vw, 2.7rem) var(--serif)". */
+  font: 400 clamp(1.8rem, 3vw, 2.7rem) var(--serif);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-card p". */
+.skill-card p {
+/* CSS PROPERTY: "max-width" is set to "430px". */
+  max-width: 430px;
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.7". */
+  line-height: 1.7;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-ripple". */
+.skill-ripple {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "right" is set to "-70px". */
+  right: -70px;
+/* CSS PROPERTY: "bottom" is set to "-70px". */
+  bottom: -70px;
+/* CSS PROPERTY: "width" is set to "150px". */
+  width: 150px;
+/* CSS PROPERTY: "height" is set to "150px". */
+  height: 150px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line-strong)". */
+  border: 1px solid var(--line-strong);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "animation" is set to "ripple 4s ease-out infinite". */
+  animation: ripple 4s ease-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".skill-ripple::after". */
+.skill-ripple::after {
+/* CSS PROPERTY: "content" is set to """". */
+  content: "";
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "inset" is set to "23px". */
+  inset: 23px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".timeline". */
+.timeline {
+/* CSS PROPERTY: "border-top" is set to "1px solid var(--line-strong)". */
+  border-top: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".timeline-item". */
+.timeline-item {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "160px 1fr". */
+  grid-template-columns: 160px 1fr;
+/* CSS PROPERTY: "gap" is set to "50px". */
+  gap: 50px;
+/* CSS PROPERTY: "padding" is set to "38px 0". */
+  padding: 38px 0;
+/* CSS PROPERTY: "border-bottom" is set to "1px solid var(--line-strong)". */
+  border-bottom: 1px solid var(--line-strong);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".timeline-item time". */
+.timeline-item time {
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "font" is set to "0.68rem var(--mono)". */
+  font: 0.68rem var(--mono);
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".timeline-item h2". */
+.timeline-item h2 {
+/* CSS PROPERTY: "margin" is set to "0 0 12px". */
+  margin: 0 0 12px;
+/* CSS PROPERTY: "font" is set to "400 clamp(1.8rem, 3vw, 2.7rem) var(--serif)". */
+  font: 400 clamp(1.8rem, 3vw, 2.7rem) var(--serif);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".timeline-item p". */
+.timeline-item p {
+/* CSS PROPERTY: "max-width" is set to "650px". */
+  max-width: 650px;
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".contact-page". */
+.contact-page {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "min-height" is set to "calc(100vh - 86px)". */
+  min-height: calc(100vh - 86px);
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 0.45fr". */
+  grid-template-columns: 1fr 0.45fr;
+/* CSS PROPERTY: "gap" is set to "70px". */
+  gap: 70px;
+/* CSS PROPERTY: "align-items" is set to "end". */
+  align-items: end;
+/* CSS PROPERTY: "padding-top" is set to "clamp(70px, 9vw, 120px)". */
+  padding-top: clamp(70px, 9vw, 120px);
+/* CSS PROPERTY: "padding-bottom" is set to "70px". */
+  padding-bottom: 70px;
+/* CSS PROPERTY: "overflow" is set to "hidden". */
+  overflow: hidden;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".contact-copy". */
+.contact-copy {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "z-index" is set to "2". */
+  z-index: 2;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".contact-copy > p:last-child". */
+.contact-copy > p:last-child {
+/* CSS PROPERTY: "max-width" is set to "640px". */
+  max-width: 640px;
+/* CSS PROPERTY: "margin" is set to "30px 0 0". */
+  margin: 30px 0 0;
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "line-height" is set to "1.75". */
+  line-height: 1.75;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".contact-actions". */
+.contact-actions {
+/* CSS PROPERTY: "position" is set to "relative". */
+  position: relative;
+/* CSS PROPERTY: "z-index" is set to "3". */
+  z-index: 3;
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "flex-direction" is set to "column". */
+  flex-direction: column;
+/* CSS PROPERTY: "gap" is set to "12px". */
+  gap: 12px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.copy-button,
+/* STYLE RULE: Apply the following declarations to ".mail-link". */
+.mail-link {
+/* CSS PROPERTY: "display" is set to "flex". */
+  display: flex;
+/* CSS PROPERTY: "justify-content" is set to "space-between". */
+  justify-content: space-between;
+/* CSS PROPERTY: "padding" is set to "16px 18px". */
+  padding: 16px 18px;
+/* CSS PROPERTY: "border" is set to "1px solid var(--acid)". */
+  border: 1px solid var(--acid);
+/* CSS PROPERTY: "background" is set to "rgba(250,246,245,0.92)". */
+  background: rgba(250,246,245,0.92);
+/* CSS PROPERTY: "color" is set to "var(--paper)". */
+  color: var(--paper);
+/* CSS PROPERTY: "text-decoration" is set to "none". */
+  text-decoration: none;
+/* CSS PROPERTY: "font" is set to "0.72rem var(--mono)". */
+  font: 0.72rem var(--mono);
+/* CSS PROPERTY: "cursor" is set to "pointer". */
+  cursor: pointer;
+/* CSS PROPERTY: "transition" is set to "0.22s ease". */
+  transition: 0.22s ease;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.copy-button:hover,
+/* STYLE RULE: Apply the following declarations to ".mail-link:hover". */
+.mail-link:hover {
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "transform" is set to "translateY(-3px)". */
+  transform: translateY(-3px);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".contact-orb". */
+.contact-orb {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "z-index" is set to "0". */
+  z-index: 0;
+/* CSS PROPERTY: "right" is set to "-8%". */
+  right: -8%;
+/* CSS PROPERTY: "top" is set to "5%". */
+  top: 5%;
+/* CSS PROPERTY: "width" is set to "48%". */
+  width: 48%;
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "border" is set to "1px solid var(--line)". */
+  border: 1px solid var(--line);
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "animation" is set to "orbSpin 16s linear infinite". */
+  animation: orbSpin 16s linear infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".contact-orb i". */
+.contact-orb i {
+/* CSS PROPERTY: "position" is set to "absolute". */
+  position: absolute;
+/* CSS PROPERTY: "width" is set to "22%". */
+  width: 22%;
+/* CSS PROPERTY: "aspect-ratio" is set to "1". */
+  aspect-ratio: 1;
+/* CSS PROPERTY: "border-radius" is set to "50%". */
+  border-radius: 50%;
+/* CSS PROPERTY: "background" is set to "var(--pink)". */
+  background: var(--pink);
+/* CSS PROPERTY: "animation" is set to "orbBounce 4s ease-in-out infinite". */
+  animation: orbBounce 4s ease-in-out infinite;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-orb i:nth-child(1)". */
+.contact-orb i:nth-child(1) { top: 5%; left: 38%; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-orb i:nth-child(2)". */
+.contact-orb i:nth-child(2) { right: 5%; bottom: 22%; background: var(--acid); animation-delay: -1.3s; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-orb i:nth-child(3)". */
+.contact-orb i:nth-child(3) { left: 5%; bottom: 22%; background: var(--ink-soft); animation-delay: -2.6s; }
+
+/* STYLE RULE: Apply the following declarations to ".site-footer". */
+.site-footer {
+/* CSS PROPERTY: "display" is set to "grid". */
+  display: grid;
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr 1fr auto". */
+  grid-template-columns: 1fr 1fr auto;
+/* CSS PROPERTY: "gap" is set to "30px". */
+  gap: 30px;
+/* CSS PROPERTY: "align-items" is set to "center". */
+  align-items: center;
+/* CSS PROPERTY: "padding-top" is set to "28px". */
+  padding-top: 28px;
+/* CSS PROPERTY: "padding-bottom" is set to "35px". */
+  padding-bottom: 35px;
+/* CSS PROPERTY: "border-top" is set to "1px solid var(--line)". */
+  border-top: 1px solid var(--line);
+/* CSS PROPERTY: "color" is set to "var(--muted)". */
+  color: var(--muted);
+/* CSS PROPERTY: "font" is set to "0.66rem var(--mono)". */
+  font: 0.66rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the following declarations to ".site-footer a". */
+.site-footer a {
+/* CSS PROPERTY: "color" is set to "var(--acid)". */
+  color: var(--acid);
+/* CSS PROPERTY: "text-decoration" is set to "none". */
+  text-decoration: none;
+/* CSS PROPERTY: "font-weight" is set to "700". */
+  font-weight: 700;
+/* CSS PROPERTY: "text-transform" is set to "uppercase". */
+  text-transform: uppercase;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".site-footer p". */
+.site-footer p { margin: 0; }
+
+/* STYLE RULE: Apply the following declarations to ".component-error". */
+.component-error {
+/* CSS PROPERTY: "position" is set to "fixed". */
+  position: fixed;
+/* CSS PROPERTY: "top" is set to "0". */
+  top: 0;
+/* CSS PROPERTY: "left" is set to "0". */
+  left: 0;
+/* CSS PROPERTY: "z-index" is set to "2000". */
+  z-index: 2000;
+/* CSS PROPERTY: "width" is set to "100%". */
+  width: 100%;
+/* CSS PROPERTY: "margin" is set to "0". */
+  margin: 0;
+/* CSS PROPERTY: "padding" is set to "12px 18px". */
+  padding: 12px 18px;
+/* CSS PROPERTY: "background" is set to "var(--acid)". */
+  background: var(--acid);
+/* CSS PROPERTY: "color" is set to "var(--ink)". */
+  color: var(--ink);
+/* CSS PROPERTY: "text-align" is set to "center". */
+  text-align: center;
+/* CSS PROPERTY: "font" is set to "0.72rem var(--mono)". */
+  font: 0.72rem var(--mono);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+.reveal,
+.reveal-item,
+.reveal-left,
+.reveal-right,
+/* STYLE RULE: Apply the following declarations to ".reveal-scale". */
+.reveal-scale {
+/* CSS PROPERTY: "opacity" is set to "0". */
+  opacity: 0;
+/* CSS PROPERTY: "transform" is set to "translateY(25px)". */
+  transform: translateY(25px);
+/* CSS PROPERTY: "transition" is set to "". */
+  transition:
+    opacity 0.75s ease,
+    transform 0.75s cubic-bezier(.22,.61,.36,1);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* STYLE RULE: Apply the declarations in this one-line rule to ".reveal-left". */
+.reveal-left { transform: translateX(-55px); }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".reveal-right". */
+.reveal-right { transform: translateX(55px); }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".reveal-scale". */
+.reveal-scale { transform: scale(0.96); }
+
+.reveal.is-visible,
+.reveal-item.is-visible,
+.reveal-left.is-visible,
+.reveal-right.is-visible,
+/* STYLE RULE: Apply the following declarations to ".reveal-scale.is-visible". */
+.reveal-scale.is-visible {
+/* CSS PROPERTY: "opacity" is set to "1". */
+  opacity: 1;
+/* CSS PROPERTY: "transform" is set to "translate(0) scale(1)". */
+  transform: translate(0) scale(1);
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* CSS PROPERTY: "a" is set to "focus-visible,". */
+a:focus-visible,
+/* STYLE RULE: Apply the following declarations to "button:focus-visible". */
+/* CSS PROPERTY: "button" is set to "focus-visible {". */
+button:focus-visible {
+/* CSS PROPERTY: "outline" is set to "2px solid var(--acid)". */
+  outline: 2px solid var(--acid);
+/* CSS PROPERTY: "outline-offset" is set to "4px". */
+  outline-offset: 4px;
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* KEYFRAMES: Define the named "gridDrift" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes gridDrift". */
+@keyframes gridDrift { to { background-position: 72px 72px, 72px 72px; } }
+/* KEYFRAMES: Define the named "loaderMark" animation. */
+@keyframes loaderMark {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { opacity: 0; transform: scale(0.55) rotate(-18deg); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "loaderName" animation. */
+@keyframes loaderName {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { opacity: 0; transform: translateY(35px); filter: blur(8px); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "loaderLine" animation. */
+@keyframes loaderLine {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { transform: scaleX(0); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { transform: scaleX(1); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "loaderFade" animation. */
+@keyframes loaderFade {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { opacity: 0; transform: translateY(8px); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { opacity: 0.72; transform: translateY(0); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "codeBlink" animation. */
+@keyframes codeBlink {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "50%". */
+  50% { opacity: 0.38; }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "monogramPulse" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes monogramPulse". */
+@keyframes monogramPulse { 50% { background: var(--pink); transform: scale(1.05); } }
+/* KEYFRAMES: Define the named "arrowNudge" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes arrowNudge". */
+@keyframes arrowNudge { 50% { transform: translateX(7px); } }
+/* KEYFRAMES: Define the named "heroFloat" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes heroFloat". */
+@keyframes heroFloat { 50% { transform: translateY(-10px); } }
+/* KEYFRAMES: Define the named "ringSpin" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes ringSpin". */
+@keyframes ringSpin { to { transform: rotate(360deg); } }
+/* KEYFRAMES: Define the named "orbitSpin" animation. */
+@keyframes orbitSpin {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { transform: rotate(var(--start)); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { transform: rotate(calc(var(--start) + 360deg)); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "counterOrbit" animation. */
+@keyframes counterOrbit {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { transform: translateX(-50%) rotate(var(--counter)); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { transform: translateX(-50%) rotate(calc(var(--counter) - 360deg)); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "indexScan" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes indexScan". */
+@keyframes indexScan { 0% { transform: translateX(-100%); } 100% { transform: translateX(300%); } }
+/* KEYFRAMES: Define the named "previewPulse" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes previewPulse". */
+@keyframes previewPulse { 50% { background: rgba(152,85,95,0.25); } }
+/* KEYFRAMES: Define the named "jsBob" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes jsBob". */
+@keyframes jsBob { 50% { transform: translateY(-9px) rotate(3deg); } }
+/* KEYFRAMES: Define the named "dotsMove" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes dotsMove". */
+@keyframes dotsMove { to { background-position: 15px 15px; } }
+/* KEYFRAMES: Define the named "pathFlash" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes pathFlash". */
+@keyframes pathFlash { to { background: var(--ink); box-shadow: 0 0 10px var(--pink); } }
+/* KEYFRAMES: Define the named "markerPulse" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes markerPulse". */
+@keyframes markerPulse { 50% { transform: scale(1.25); } }
+/* KEYFRAMES: Define the named "ripple" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes ripple". */
+@keyframes ripple { 0% { transform: scale(0.45); opacity: 0; } 35% { opacity: 1; } 100% { transform: scale(1.45); opacity: 0; } }
+/* KEYFRAMES: Define the named "orbSpin" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes orbSpin". */
+@keyframes orbSpin { to { transform: rotate(360deg); } }
+/* KEYFRAMES: Define the named "orbBounce" animation. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "@keyframes orbBounce". */
+@keyframes orbBounce { 50% { transform: translateY(-22px) scale(1.12); } }
+/* KEYFRAMES: Define the named "factRipple" animation. */
+@keyframes factRipple {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "0%". */
+  0% { transform: scale(0.55); opacity: 0; }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "40%". */
+  40% { opacity: 1; }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "100%". */
+  100% { transform: scale(1.45); opacity: 0; }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+/* KEYFRAMES: Define the named "tickerMove" animation. */
+@keyframes tickerMove {
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "from". */
+  from { transform: translateX(0); }
+/* ANIMATION STEP: Define styles at this point in the animation timeline. */
+/* STYLE RULE: Apply the declarations in this one-line rule to "to". */
+  to { transform: translateX(-50%); }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* MEDIA QUERY: Apply the following rules only at this viewport size. */
+@media (max-width: 900px) {
+/* STYLE RULE: Apply the declarations in this one-line rule to ".hero". */
+  .hero { grid-template-columns: 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".hero-visual". */
+  .hero-visual { max-width: 620px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".page-heading". */
+  .page-heading { grid-template-columns: 1fr; gap: 22px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".page-heading .eyebrow". */
+  .page-heading .eyebrow { margin-bottom: 0; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".project". */
+  .project { grid-template-columns: 230px 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-page". */
+  .contact-page { grid-template-columns: 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-actions". */
+  .contact-actions { max-width: 450px; }
+  .about-heading,
+  .application-note,
+/* STYLE RULE: Apply the following declarations to ".application-checklist". */
+  .application-checklist {
+/* CSS PROPERTY: "grid-template-columns" is set to "1fr". */
+    grid-template-columns: 1fr;
+/* CSS PROPERTY: "gap" is set to "24px". */
+    gap: 24px;
+  }
+/* END OF RULE: The current CSS rule or block has ended. */
+/* STYLE RULE: Apply the declarations in this one-line rule to ".about-heading .eyebrow". */
+  .about-heading .eyebrow { margin-bottom: 0; }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* MEDIA QUERY: Apply the following rules only at this viewport size. */
+@media (max-width: 700px) {
+/* STYLE RULE: Apply the declarations in this one-line rule to ".site-header". */
+  .site-header { top: 8px; padding: 0 12px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".nav-bar". */
+  .nav-bar { padding: 10px 12px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".brand-name". */
+  .brand-name { display: none; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".nav-links". */
+  .nav-links { gap: 13px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".nav-links a". */
+  .nav-links a { font-size: 0.62rem; }
+  .page-shell,
+/* STYLE RULE: Apply the declarations in this one-line rule to ".site-footer". */
+  .site-footer { padding-left: 18px; padding-right: 18px; }
+  .hero h1,
+  .page-heading h1,
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-page h1". */
+  .contact-page h1 { font-size: clamp(3.8rem, 20vw, 6.5rem); }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".hero-visual". */
+  .hero-visual { max-width: 100%; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".about-grid". */
+  .about-grid { grid-template-columns: 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".fact-card-wide". */
+  .fact-card-wide { grid-column: 1; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".hobby-row". */
+  .hobby-row { grid-template-columns: 1fr; gap: 25px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".language-row". */
+  .language-row { grid-template-columns: 1fr; gap: 20px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".achievement-row". */
+  .achievement-row { grid-template-columns: 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".application-note". */
+  .application-note { padding: 34px 24px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".project". */
+  .project { grid-template-columns: 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".project-preview". */
+  .project-preview { min-height: 190px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".skill-grid". */
+  .skill-grid { grid-template-columns: 1fr; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".timeline-item". */
+  .timeline-item { grid-template-columns: 1fr; gap: 12px; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".contact-orb". */
+  .contact-orb { width: 90%; right: -35%; top: 10%; opacity: 0.45; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".site-footer". */
+  .site-footer { grid-template-columns: 1fr; gap: 10px; }
+}
+/* END OF RULE: The current CSS rule or block has ended. */
+
+/* MEDIA QUERY: Apply the following rules only at this viewport size. */
+@media (prefers-reduced-motion: reduce) {
+/* STYLE RULE: Apply the declarations in this one-line rule to "html". */
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+/* STYLE RULE: Apply the following declarations to "*::after". */
+  *::after {
+/* CSS PROPERTY: "animation-duration" is set to "0.01ms !important". */
+    animation-duration: 0.01ms !important;
+/* CSS PROPERTY: "animation-iteration-count" is set to "1 !important". */
+    animation-iteration-count: 1 !important;
+/* CSS PROPERTY: "transition-duration" is set to "0.01ms !important". */
+    transition-duration: 0.01ms !important;
+  }
+/* END OF RULE: The current CSS rule or block has ended. */
+  .reveal,
+  .reveal-item,
+  .reveal-left,
+  .reveal-right,
+/* STYLE RULE: Apply the declarations in this one-line rule to ".reveal-scale". */
+  .reveal-scale { opacity: 1; transform: none; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".is-loading". */
+  .is-loading { overflow: auto; }
+/* STYLE RULE: Apply the declarations in this one-line rule to ".brand-loader". */
+  .brand-loader { display: none; }
+}
+/* END OF RULE: The current CSS rule or block has ended. */

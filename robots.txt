@@ -1,0 +1,6 @@
+# robots.txt tells search-engine crawlers which paths they may visit.
+# * applies this rule to every crawler.
+User-agent: *
+# Allow all public pages.
+Allow: /
+
